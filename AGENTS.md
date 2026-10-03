@@ -12,5 +12,4 @@
   Conentrate on *why* the code is the way it is.  Noting future work is also
   fine.
 
-- Never, ever, EVER, EVER run git commands or the github CLI.  The one exception
-  is the github CLI `issue` subcommand, for managing issues.
+- Never, ever, EVER, EVER run git commands.
