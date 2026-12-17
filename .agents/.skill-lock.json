@@ -10,6 +10,16 @@
       "pluginName": "mattpocock-skills",
       "installedAt": "2026-09-26T22:12:25.745Z",
       "updatedAt": "2026-09-26T22:12:25.745Z"
+    },
+    "ste80-humanizer": {
+      "source": "Dodaios/ste80-humanizer",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Dodaios/ste80-humanizer.git",
+      "skillPath": "SKILL.md",
+      "skillFolderHash": "99bc468482599f5d75f595e2c1adf893ebff4d8f",
+      "pluginName": "ste80-humanizer",
+      "installedAt": "2026-11-10T18:05:26.517Z",
+      "updatedAt": "2026-11-10T18:05:26.517Z"
     }
   },
   "dismissed": {

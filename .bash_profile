@@ -9,6 +9,8 @@ export LINODE_GENERAL="45.79.150.74"
 export EDITOR=vim
 export PAGER=less
 
+export OBSIDIAN_PLUGIN_DIR="${HOME}/prime-remote/.obsidian/plugins/"
+
 source "${HOME}/dots/bash/xterm_colors.bash"
 source "${HOME}/dots/bash/prompt.bash"
 
@@ -37,3 +39,4 @@ then
 fi
 
 . "$HOME/.cargo/env"
+
